@@ -305,7 +305,7 @@ When I'm not writing code, I'm usually doing something completely different.
 
 <div align="center">
 
-### 💭 `build → break → fix → repeat`
+### 💭 `building shit that shouldn't be built`
 
 <br>
 
