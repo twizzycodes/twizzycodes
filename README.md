@@ -4,7 +4,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Developer;TypeScript+%7C+JavaScript+%7C+Python+%7C+C%2B%2B;Web+%26+Software+Development;Building+things+from+scratch" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Developer;TypeScript+%7C+JavaScript+%7C+Python+%7C+C%2B%2B;Web+%26+Software+Development;Building+random+shit+lol" />
 
 <br><br>
 
