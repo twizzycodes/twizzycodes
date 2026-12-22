@@ -11,7 +11,7 @@
 <a href="https://twizzy.codes">
 <img src="https://img.shields.io/badge/Portfolio-twizzy.codes-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
-<a href="https://www.youtube.com/@bigcheesh">
+<a href="https://www.youtube.com/">
 <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
@@ -67,13 +67,6 @@ Working with TypeScript, JavaScript, Python, C#, C++, Lua and Swift.
 
 ---
 
-## Contributions
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=twizzycodes&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="95%"/>
-
-</div>
 
 <div align="center">
 
